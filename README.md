@@ -24,7 +24,22 @@ Clone the repository:
 git clone https://github.com/ediacaranlabs/ediacaran.git
 ```
 
-Copy the systemd service file into the system service directory:
+Copy the server directory to the /etc directory:
+``` bash
+sudo mv ./ediacaran /etc/ediacaran
+```
+
+Create the ediacaran system user:
+``` bash
+sudo adduser --system --no-create-home --shell /usr/sbin/nologin username
+```
+
+Change the ownership of the /etc/ediacaran directory to the ediacaran user:
+``` bash
+sudo chown ediacaran:ediacaran -R /etc/ediacaran
+```
+
+Copy the systemd service file to the system services directory:
 
 ``` bash
 sudo cp /etc/ediacaran/service/ediacaran.service /etc/systemd/system/ediacaran.service
