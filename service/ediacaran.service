@@ -1,0 +1,18 @@
+[Unit]
+Description=Ediacaran Application Server
+After=network.target
+
+[Service]
+Type=simple
+
+User=ediacaran
+Group=ediacaran
+WorkingDirectory=/etc/ediacaran
+ExecStart=/usr/bin/java -Dsystem.security.policy=config/security.json -jar ediacaran-weld-1.0.0.jar --app=config/ediacaran-config.xml --default=config/ediacaran-dev.properties --logger=config/log4j.configuration
+Restart=always
+RestartSec=10
+SuccessExitStatus=143
+StandardOutput=journal
+
+[Install]
+WantedBy=multi-user.target
