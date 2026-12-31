@@ -26,12 +26,17 @@ git clone https://github.com/ediacaranlabs/ediacaran.git
 
 Copy the server directory to the /etc directory:
 ``` bash
-sudo mv ./ediacaran /etc/ediacaran
+sudo mv ./ediacaran /etc
 ```
 
 Create the ediacaran system user:
 ``` bash
 sudo adduser --system --no-create-home --shell /usr/sbin/nologin ediacaran
+```
+
+Create the ediacaran system group:
+``` bash
+addgroup --system ediacaran
 ```
 
 Change the ownership of the /etc/ediacaran directory to the ediacaran user:
