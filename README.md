@@ -31,7 +31,7 @@ sudo mv ./ediacaran /etc/ediacaran
 
 Create the ediacaran system user:
 ``` bash
-sudo adduser --system --no-create-home --shell /usr/sbin/nologin username
+sudo adduser --system --no-create-home --shell /usr/sbin/nologin ediacaran
 ```
 
 Change the ownership of the /etc/ediacaran directory to the ediacaran user:
