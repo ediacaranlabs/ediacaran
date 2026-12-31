@@ -1,6 +1,4 @@
-# Ediacaran
-
-## Description
+![Logo](repo/logo-ed.png){: style="display: block; margin: 0 auto;" }
 
 The Ediacaran application is designed using a modular architecture
 approach, meaning it is built as a collection of smaller, self-contained
