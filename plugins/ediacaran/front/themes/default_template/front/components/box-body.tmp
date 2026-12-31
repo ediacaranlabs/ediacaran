@@ -1,0 +1,3 @@
+<div {attr} class="box-body">
+	{content}
+</div>

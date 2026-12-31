@@ -1,0 +1,3 @@
+<li {attr} class="nav-item dropdown">
+	{content}
+</li>

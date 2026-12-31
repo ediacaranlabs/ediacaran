@@ -1,0 +1,3 @@
+<table {attr} class="table {classStyle} {style} {align}">
+	{content}
+</table>

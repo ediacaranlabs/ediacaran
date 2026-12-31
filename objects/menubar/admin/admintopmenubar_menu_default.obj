@@ -1,0 +1,1 @@
+{"itens":[{"itens":[],"resource":"${plugins.ediacaran.front.web_path}/logout","icon":"sign-out","name":"Sair","id":"logout","persistent":true,"order":-100}],"name":"Admin Top Menu Bar","id":"admintopmenubar"}

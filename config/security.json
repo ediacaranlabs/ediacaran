@@ -1,0 +1,108 @@
+{
+	"restrictionPackages": [
+		"java.lang.reflect",
+		"java.io",
+		"java.nio",
+		"java.net"
+	],
+	"restrictionClasses": [
+		"java.lang.System",
+		"java.lang.ClassLoader",
+		"java.io.File",
+		"java.lang.Thread",
+		"java.lang.reflect.Method",
+		"java.lang.reflect.Field",
+		"java.lang.reflect.Constructor",
+		"java.io.FileSystem"
+	],
+	"restrictionMethods": [
+		{
+			"className": "java.lang.Thread",
+			"methods": [
+				"currentThread"
+			]
+		},
+		{
+			"className": "java.lang.Class",
+			"methods": [
+				"getResourceAsStream"
+			]
+		},
+		{
+			"className": "java.net.URL",
+			"methods": [
+				"openConnection",
+				"openStream"
+			]
+		}
+	],
+	"permissions":[
+		{
+			"type": "FILE",
+			"name": "ALL",
+			"actions": "all"
+		},
+		{
+			"type": "RESOURCE",
+			"name": "ALL",
+			"actions": "all"
+		},
+		{
+			"type": "PROPERTY",
+			"name": "ALL",
+			"actions": "all"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "registry.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "context.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "class.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "package.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "method.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "setContextClassLoader"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "getContextClassLoader"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "security.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "app.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "doPrivileged"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "securityClassLoader"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "system.plugins.*"
+		},
+		{
+			"type": "RUNTIME",
+			"name": "securityThread.*"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+<!-- nivo:{id} -->
+<div {attr}>
+	<div class="nivo-slider">
+		{images}
+	</div>
+	<div class="container"> 
+		<div class="row"> 
+			<div class="col-12"> 
+				{captions}
+			</div> 
+		</div> 
+	</div> 
+</div>
+<script language="javascript">
+$.AppContext.onload(function()&#123;
+
+	$.AppContext.nivo.apply('{id}');
+	
+&#125;);
+</script>
+<!-- /nivo:{id} -->

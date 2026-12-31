@@ -1,0 +1,3 @@
+<div class="tab-pane {show} {active}" id="{id}-content" role="tabpanel" aria-labelledby="{id}-content">
+{content}
+</div>

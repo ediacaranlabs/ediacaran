@@ -1,0 +1,11 @@
+<script language="javascript">
+	$.AppContext.onload(function()&#123;
+	
+		$.AppContext.validator.addRules(&#123;
+			form: "{form}", 
+			field: "{field}", 
+			rules: [{validators}]
+		&#125;);
+		
+	&#125;);
+</script>

@@ -1,0 +1,3 @@
+<div {attr} class="input-group {size} {classStyle} {align}">
+	{content}
+</div>

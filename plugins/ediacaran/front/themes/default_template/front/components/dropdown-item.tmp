@@ -1,0 +1,3 @@
+<a {attr} href="{src}" class="dropdown-item">
+	{content}
+</a>

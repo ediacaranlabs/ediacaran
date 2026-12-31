@@ -1,0 +1,3 @@
+<div {attr} class="box-header {classStyle} {align}">
+	{content}
+</div>

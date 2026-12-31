@@ -1,0 +1,1 @@
+<label {attr} class="{style} {size} {classStyle} {align}" >{content}</label>

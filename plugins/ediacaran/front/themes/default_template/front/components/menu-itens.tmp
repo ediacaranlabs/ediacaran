@@ -1,0 +1,3 @@
+<ul id="menu_itens_{parent-id}" class="navbar-nav{align}">
+	{content}
+</ul>

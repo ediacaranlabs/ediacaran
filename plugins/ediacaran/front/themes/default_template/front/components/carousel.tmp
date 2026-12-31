@@ -1,0 +1,19 @@
+<!-- carousel:{id} -->
+<div {attr} class="jcarousel-wrapper">
+    <div class="jcarousel">
+        <ul class="jcarousel-item">
+			{content}        
+        </ul>
+    </div>
+
+    <a href="#" class="jcarousel-control-prev">&lsaquo;</a>
+    <a href="#" class="jcarousel-control-next">&rsaquo;</a>
+
+    <p class="jcarousel-pagination"></p>
+</div>
+<script language="javascript">
+$.AppContext.onload(function()&#123;
+	$.AppContext.carousel.apply('{id}');
+&#125;);
+</script>
+<!-- /carousel:{id} -->

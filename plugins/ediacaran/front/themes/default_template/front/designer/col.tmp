@@ -1,0 +1,3 @@
+<div {attr} class="{size} {style} {align} {classStyle}">
+{content}
+</div>

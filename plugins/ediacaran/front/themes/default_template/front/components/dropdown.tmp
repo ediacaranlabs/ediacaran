@@ -1,0 +1,6 @@
+<button {attr} class="btn {style} {size} {variation} dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    {label}
+</button>
+<div class="dropdown-menu" aria-labelledby="{id}">
+    {content}
+</div>

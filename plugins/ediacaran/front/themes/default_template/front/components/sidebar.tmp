@@ -1,0 +1,3 @@
+<aside {attr} class="sidebar {style} {align} {classStyle} {autoAdjust}">
+	{content}
+</aside>
